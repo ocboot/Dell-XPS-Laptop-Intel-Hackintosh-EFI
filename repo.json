@@ -1,0 +1,106 @@
+{
+  "repo": "Dell-XPS-Laptop-Intel-Hackintosh-EFI",
+  "org": "ocboot",
+  "platform": "Intel",
+  "device_type": "Laptop",
+  "display_name": "Dell XPS Laptop Intel",
+  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for Dell XPS Laptop Intel (12 models) — https://ocboot.com",
+  "topics": [
+    "hackintosh",
+    "opencore",
+    "opencore-efi",
+    "efi",
+    "macos",
+    "ocboot",
+    "laptop",
+    "intel",
+    "dell",
+    "xps"
+  ],
+  "models": [
+    {
+      "rel": "笔记本/Intel/Dell/XPS/XPS 12 9250 - Latitude 7275",
+      "slug": "dell-xps-12-9250-latitude-7275-efi",
+      "title_en": "Dell XPS 12 9250 - Latitude 7275",
+      "folder": "Dell-XPS-12-9250-Latitude-7275",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Dell/XPS/13 7390",
+      "slug": "dell-xps-13-7390-efi",
+      "title_en": "Dell XPS 13 7390",
+      "folder": "Dell-XPS-13-7390",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Dell/XPS/13 9350",
+      "slug": "dell-xps-13-9350-efi",
+      "title_en": "Dell XPS 13 9350",
+      "folder": "Dell-XPS-13-9350",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Dell/XPS/13 9360",
+      "slug": "dell-xps-13-9360-efi",
+      "title_en": "Dell XPS 13 9360",
+      "folder": "Dell-XPS-13-9360",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Dell/XPS/13 9365",
+      "slug": "dell-xps-13-9365-efi",
+      "title_en": "Dell XPS 13 9365",
+      "folder": "Dell-XPS-13-9365",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Dell/XPS/13 9370",
+      "slug": "dell-xps-13-9370-efi",
+      "title_en": "Dell XPS 13 9370",
+      "folder": "Dell-XPS-13-9370",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Dell/XPS/15 7590",
+      "slug": "dell-xps-15-7590-efi",
+      "title_en": "Dell XPS 15 7590",
+      "folder": "Dell-XPS-15-7590",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Dell/XPS/15 9500",
+      "slug": "dell-xps-15-9500-efi",
+      "title_en": "Dell XPS 15 9500",
+      "folder": "Dell-XPS-15-9500",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Dell/XPS/15 9550",
+      "slug": "dell-xps-15-9550-efi",
+      "title_en": "Dell XPS 15 9550",
+      "folder": "Dell-XPS-15-9550",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Dell/XPS/15 9560",
+      "slug": "dell-xps-15-9560-efi",
+      "title_en": "Dell XPS 15 9560",
+      "folder": "Dell-XPS-15-9560",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Dell/XPS/15 9570",
+      "slug": "dell-xps-15-9570-efi",
+      "title_en": "Dell XPS 15 9570",
+      "folder": "Dell-XPS-15-9570",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Dell/XPS/17 9700",
+      "slug": "dell-xps-17-9700-efi",
+      "title_en": "Dell XPS 17 9700",
+      "folder": "Dell-XPS-17-9700",
+      "version": "1.0.8"
+    }
+  ]
+}
