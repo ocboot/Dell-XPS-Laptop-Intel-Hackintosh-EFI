@@ -17,18 +17,18 @@
 
 ## Supported Models
 
-- **Dell XPS 12 9250 - Latitude 7275** — [EFI Download](https://github.com/ocboot/Dell-XPS-Laptop-Intel-Hackintosh-EFI/releases/download/latest/Dell-XPS-12-9250-Latitude-7275-EFI.7z) · [Details](https://ocboot.com/dell-xps-12-9250-latitude-7275-efi/)
-- **Dell XPS 13 7390** — [EFI Download](https://github.com/ocboot/Dell-XPS-Laptop-Intel-Hackintosh-EFI/releases/download/latest/Dell-XPS-13-7390-EFI.7z) · [Details](https://ocboot.com/dell-xps-13-7390-efi/)
-- **Dell XPS 13 9350** — [EFI Download](https://github.com/ocboot/Dell-XPS-Laptop-Intel-Hackintosh-EFI/releases/download/latest/Dell-XPS-13-9350-EFI.7z) · [Details](https://ocboot.com/dell-xps-13-9350-efi/)
-- **Dell XPS 13 9360** — [EFI Download](https://github.com/ocboot/Dell-XPS-Laptop-Intel-Hackintosh-EFI/releases/download/latest/Dell-XPS-13-9360-EFI.7z) · [Details](https://ocboot.com/dell-xps-13-9360-efi/)
-- **Dell XPS 13 9365** — [EFI Download](https://github.com/ocboot/Dell-XPS-Laptop-Intel-Hackintosh-EFI/releases/download/latest/Dell-XPS-13-9365-EFI.7z) · [Details](https://ocboot.com/dell-xps-13-9365-efi/)
-- **Dell XPS 13 9370** — [EFI Download](https://github.com/ocboot/Dell-XPS-Laptop-Intel-Hackintosh-EFI/releases/download/latest/Dell-XPS-13-9370-EFI.7z) · [Details](https://ocboot.com/dell-xps-13-9370-efi/)
-- **Dell XPS 15 7590** — [EFI Download](https://github.com/ocboot/Dell-XPS-Laptop-Intel-Hackintosh-EFI/releases/download/latest/Dell-XPS-15-7590-EFI.7z) · [Details](https://ocboot.com/dell-xps-15-7590-efi/)
-- **Dell XPS 15 9500** — [EFI Download](https://github.com/ocboot/Dell-XPS-Laptop-Intel-Hackintosh-EFI/releases/download/latest/Dell-XPS-15-9500-EFI.7z) · [Details](https://ocboot.com/dell-xps-15-9500-efi/)
-- **Dell XPS 15 9550** — [EFI Download](https://github.com/ocboot/Dell-XPS-Laptop-Intel-Hackintosh-EFI/releases/download/latest/Dell-XPS-15-9550-EFI.7z) · [Details](https://ocboot.com/dell-xps-15-9550-efi/)
-- **Dell XPS 15 9560** — [EFI Download](https://github.com/ocboot/Dell-XPS-Laptop-Intel-Hackintosh-EFI/releases/download/latest/Dell-XPS-15-9560-EFI.7z) · [Details](https://ocboot.com/dell-xps-15-9560-efi/)
-- **Dell XPS 15 9570** — [EFI Download](https://github.com/ocboot/Dell-XPS-Laptop-Intel-Hackintosh-EFI/releases/download/latest/Dell-XPS-15-9570-EFI.7z) · [Details](https://ocboot.com/dell-xps-15-9570-efi/)
-- **Dell XPS 17 9700** — [EFI Download](https://github.com/ocboot/Dell-XPS-Laptop-Intel-Hackintosh-EFI/releases/download/latest/Dell-XPS-17-9700-EFI.7z) · [Details](https://ocboot.com/dell-xps-17-9700-efi/)
+- **Dell XPS 12 9250 - Latitude 7275** — [EFI Download](https://github.com/ocboot/Dell-XPS-Laptop-Intel-Hackintosh-EFI/releases/download/latest/Dell-XPS-12-9250-Latitude-7275-EFI.7z) · [Details](https://ocboot.com/dell-xps-12-9250-latitude-7275-hackintosh-efi/)
+- **Dell XPS 13 7390** — [EFI Download](https://github.com/ocboot/Dell-XPS-Laptop-Intel-Hackintosh-EFI/releases/download/latest/Dell-XPS-13-7390-EFI.7z) · [Details](https://ocboot.com/dell-xps-13-7390-hackintosh-efi/)
+- **Dell XPS 13 9350** — [EFI Download](https://github.com/ocboot/Dell-XPS-Laptop-Intel-Hackintosh-EFI/releases/download/latest/Dell-XPS-13-9350-EFI.7z) · [Details](https://ocboot.com/dell-xps-13-9350-hackintosh-efi/)
+- **Dell XPS 13 9360** — [EFI Download](https://github.com/ocboot/Dell-XPS-Laptop-Intel-Hackintosh-EFI/releases/download/latest/Dell-XPS-13-9360-EFI.7z) · [Details](https://ocboot.com/dell-xps-13-9360-hackintosh-efi/)
+- **Dell XPS 13 9365** — [EFI Download](https://github.com/ocboot/Dell-XPS-Laptop-Intel-Hackintosh-EFI/releases/download/latest/Dell-XPS-13-9365-EFI.7z) · [Details](https://ocboot.com/dell-xps-13-9365-hackintosh-efi/)
+- **Dell XPS 13 9370** — [EFI Download](https://github.com/ocboot/Dell-XPS-Laptop-Intel-Hackintosh-EFI/releases/download/latest/Dell-XPS-13-9370-EFI.7z) · [Details](https://ocboot.com/dell-xps-13-9370-hackintosh-efi/)
+- **Dell XPS 15 7590** — [EFI Download](https://github.com/ocboot/Dell-XPS-Laptop-Intel-Hackintosh-EFI/releases/download/latest/Dell-XPS-15-7590-EFI.7z) · [Details](https://ocboot.com/dell-xps-15-7590-hackintosh-efi/)
+- **Dell XPS 15 9500** — [EFI Download](https://github.com/ocboot/Dell-XPS-Laptop-Intel-Hackintosh-EFI/releases/download/latest/Dell-XPS-15-9500-EFI.7z) · [Details](https://ocboot.com/dell-xps-15-9500-hackintosh-efi/)
+- **Dell XPS 15 9550** — [EFI Download](https://github.com/ocboot/Dell-XPS-Laptop-Intel-Hackintosh-EFI/releases/download/latest/Dell-XPS-15-9550-EFI.7z) · [Details](https://ocboot.com/dell-xps-15-9550-hackintosh-efi/)
+- **Dell XPS 15 9560** — [EFI Download](https://github.com/ocboot/Dell-XPS-Laptop-Intel-Hackintosh-EFI/releases/download/latest/Dell-XPS-15-9560-EFI.7z) · [Details](https://ocboot.com/dell-xps-15-9560-hackintosh-efi/)
+- **Dell XPS 15 9570** — [EFI Download](https://github.com/ocboot/Dell-XPS-Laptop-Intel-Hackintosh-EFI/releases/download/latest/Dell-XPS-15-9570-EFI.7z) · [Details](https://ocboot.com/dell-xps-15-9570-hackintosh-efi/)
+- **Dell XPS 17 9700** — [EFI Download](https://github.com/ocboot/Dell-XPS-Laptop-Intel-Hackintosh-EFI/releases/download/latest/Dell-XPS-17-9700-EFI.7z) · [Details](https://ocboot.com/dell-xps-17-9700-hackintosh-efi/)
 
 ## Installation Guide
 
